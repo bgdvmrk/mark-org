@@ -68,7 +68,7 @@ footer a{color:var(--ink);font-weight:700}
 @media(max-width:900px){.nav nav{display:none}.sp,.cc{grid-template-columns:minmax(0,1fr)}.chip{display:none}section{padding:80px 16px}.av{width:44px;height:44px;margin:-22px 0 0 -22px}.sub{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chip{transition:none}}
 </style>
-<style>#allrecords,.t-records{overflow:visible!important}html,body,#allrecords{background:#080605!important}.t123{background:#080605}</style>
+<style>#allrecords,.t-records{overflow:visible!important}html,body,#allrecords{background:#080605!important}.t123{background:#080605}.t-rec,.t396__artboard,.t396__carrier,.t396__filter{background-color:#080605!important}</style>
 
 <header class="nav">
   <a class="logo" href="#top"><i></i>Марк Богданов</a>
