@@ -1,0 +1,282 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;--bg:#080605;--ink:#f6efe9;--mute:#a39892;--line:rgba(255,120,80,.16);--o1:#dc3025;--o2:#f0693f;--o3:#ffb08a;--card:#120d0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:40;width:min(1100px,calc(100% - 24px));display:flex;align-items:center;gap:28px;padding:12px 12px 12px 24px;border-radius:22px;background:rgba(20,12,9,.72);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
+.logo i{width:26px;height:26px;border-radius:50%;background:url(https://bgdvmrk.github.io/mark-org/plate.jpg) center/cover;box-shadow:0 0 18px rgba(240,105,63,.6)}
+.nav nav{display:flex;gap:26px;margin-inline:auto;font-weight:600;font-size:15px;color:var(--mute)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap;cursor:pointer}
+.btn.p{background:linear-gradient(180deg,#f36b40,#dc3025);color:#fff;box-shadow:0 8px 40px rgba(220,48,37,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.p:hover{transform:translateY(-1px);box-shadow:0 10px 50px rgba(240,105,63,.6),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn.g{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);color:var(--ink)}
+.btn.g:hover{background:rgba(255,255,255,.08)}
+.btn:focus-visible{outline:2px solid var(--o3);outline-offset:3px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.hero{position:relative;height:100svh;min-height:680px;display:grid;place-items:center;overflow:hidden}
+#orb{position:absolute;inset:0;width:100%;height:100%;display:block}
+.glow{position:absolute;left:50%;top:52%;width:min(70vw,760px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(220,48,37,.30),rgba(240,105,63,.10) 55%,transparent);pointer-events:none;filter:blur(10px)}
+.hc{position:relative;z-index:2;text-align:center;padding:90px 16px 0;max-width:820px;pointer-events:none}
+.hc .btn,.hc a{pointer-events:auto}
+.badge{display:inline-flex;gap:10px;align-items:center;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(20,12,9,.6);font-size:13px;font-weight:600;color:var(--o3)}
+.badge b{width:7px;height:7px;border-radius:50%;background:var(--o2);box-shadow:0 0 10px var(--o2)}
+h1{margin:22px 0 0;font-weight:800;font-size:clamp(38px,6.6vw,76px);line-height:1.02;letter-spacing:-.035em}
+h1 span{display:block;background:linear-gradient(90deg,#ff8a5b,#f0693f 45%,#dc3025);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:22px auto 0;max-width:600px;font-size:18px;color:#d2c6bf}
+.cta{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.chip{position:absolute;z-index:1;display:flex;gap:9px;align-items:center;padding:10px 16px;border-radius:14px;background:rgba(18,11,8,.72);border:1px solid var(--line);font-weight:700;font-size:14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);white-space:nowrap;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.chip svg{width:16px;height:16px;stroke:var(--o2);fill:none;stroke-width:2}
+.scrollhint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;font-size:13px;color:var(--mute)}
+section{position:relative;padding:120px 16px}
+.wrap{max-width:1180px;margin:0 auto}
+.kick{color:var(--o2);font-weight:700;font-size:15px}
+h2{margin:10px 0 0;font-weight:800;font-size:clamp(32px,4.6vw,54px);line-height:1.05;letter-spacing:-.03em}
+h2 em{font-style:normal;color:var(--o2)}
+.lead{margin:18px 0 0;max-width:640px;color:#cbbfb8;font-size:18px}
+.sp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:50px}
+.sphere{position:relative;aspect-ratio:1;width:100%;max-width:600px;margin:0 auto;cursor:grab;touch-action:pan-y;user-select:none}
+.sphere:active{cursor:grabbing}
+.sphere::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(closest-side,rgba(220,48,37,.28),transparent 70%)}
+.av{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#1a120e center/cover;box-shadow:0 0 0 1.5px rgba(0,0,0,.6);will-change:transform,opacity}
+.av.r{box-shadow:0 0 0 3px var(--o2),0 0 22px rgba(240,105,63,.7)}
+.tip{position:absolute;z-index:999;pointer-events:none;padding:7px 12px;border-radius:10px;background:#fff;color:#111;font-weight:700;font-size:13px;white-space:nowrap;transform:translate(-50%,-150%);opacity:0;transition:opacity .15s}
+.hint{text-align:center;margin-top:10px;font-size:13px;color:var(--mute)}
+.cards{display:grid;gap:16px}
+.card{padding:28px;border-radius:24px;background:var(--card);border:1px solid rgba(255,255,255,.07)}
+.card small{display:inline-block;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.05);font-size:13px;font-weight:600;color:var(--mute)}
+.card .n{margin-top:12px;font-weight:800;font-size:clamp(40px,5vw,58px);line-height:1;letter-spacing:-.04em;color:var(--o2)}
+.card p{margin:10px 0 0;color:#cbbfb8}
+.cc{position:relative;overflow:hidden;border-radius:32px;padding:clamp(32px,6vw,72px);background:url(https://bgdvmrk.github.io/mark-org/plate.jpg) center/cover;color:#fff;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:end}
+.cc::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.cc>*{position:relative;z-index:1}
+.cc .kick{color:#fff;opacity:.85}
+.cc h2{font-size:clamp(34px,5vw,64px)}
+.cc p{margin:16px 0 0;font-size:18px;max-width:560px;color:rgba(255,255,255,.92)}
+.cc ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cc li{padding:14px 18px;border-radius:16px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.22);font-weight:700}
+.cc li span{display:block;font-weight:600;font-size:14px;opacity:.85}
+.cc .btn{margin-top:28px;background:#fff;color:#c42a1f}
+.cc .btn:hover{transform:translateY(-1px)}
+footer{padding:40px 16px 60px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.07);padding-top:28px}
+footer a{color:var(--ink);font-weight:700}
+@media(max-width:1100px){.chip{display:none}}
+@media(max-width:900px){.nav nav{display:none}.sp,.cc{grid-template-columns:minmax(0,1fr)}.chip{display:none}section{padding:80px 16px}.av{width:44px;height:44px;margin:-22px 0 0 -22px}.sub{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chip{transition:none}}
+</style>
+<style>#allrecords,.t-records{overflow:visible!important}html,body,#allrecords{background:#080605!important}.t123{background:#080605}</style>
+
+<header class="nav">
+  <a class="logo" href="#top"><i></i>Марк Богданов</a>
+  <nav><a href="#speakers">Спикеры</a><a href="#numbers">Цифры</a><a href="#claudeconf">ClaudeConf.ru</a></nav>
+  <a class="btn p" href="https://t.me/fest">Написать</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <canvas id="orb" aria-hidden="true"></canvas>
+  <div class="glow"></div>
+  <div class="chip" data-x="-0.36" data-y="-0.24"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.7.8 2.7 2.5 3 5.2"/></svg>Собирает спикеров</div>
+  <div class="chip" data-x="0.36" data-y="-0.2"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8M15 8h5v5"/></svg>Ведёт трафик партнёрам</div>
+  <div class="chip" data-x="-0.37" data-y="0.2"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9.5l4.5 2.5-4.5 2.5z"/></svg>Продаёт записи эфиров</div>
+  <div class="chip" data-x="0.37" data-y="0.25"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Запускает новые ниши</div>
+  <div class="hc">
+    <span class="badge"><b></b>Организатор wbcom.ru и ClaudeConf.ru</span>
+    <h1>Собираю конференции,<span>которые продают</span></h1>
+    <p class="sub">Спикеры уходят с подписчиками и заявками, партнёры получают трафик, участники — свежий срез рынка. 13 конференций за полтора года.</p>
+    <div class="cta"><a class="btn p" href="https://t.me/fest">Выступить у меня</a><a class="btn g" href="#speakers">Кто уже выступал</a></div>
+  </div>
+  <div class="scrollhint">Подвигай курсором по шару</div>
+</div>
+
+<section id="speakers">
+  <div class="wrap">
+    <div class="kick">wbcom.ru</div>
+    <h2>У меня выступили <em>176+ спикеров</em></h2>
+    <p class="lead">Селлеры, владельцы брендов, агентства и авторы Telegram-каналов. На сфере — те, чьи фото есть в архиве wbcom.ru.</p>
+    <div class="sp">
+      <div>
+        <div class="sphere" id="sphere"><div class="tip" id="tip"></div></div>
+        <div class="hint">↔ Крути сферу</div>
+      </div>
+      <div class="cards" id="numbers">
+        <div class="card"><small>Выступления</small><div class="n">339</div><p>Выступлений на 13 конференциях с июля 2025 года. 228 из них — за последние 12 месяцев.</p></div>
+        <div class="card"><small>Конференции</small><div class="n">13</div><p>Онлайн-конференций wbcom.ru за полтора года, по 2–4 дня эфиров. Последняя — 26–29 ноября, 44 спикера.</p></div>
+        <div class="card"><small>Аудитория</small><div class="n">15 392</div><p>Предпринимателя в базе wbcom.ru: регистрации, покупатели записей, подписчики бота.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="claudeconf">
+  <div class="wrap">
+    <div class="cc">
+      <div>
+        <div class="kick">Второе направление</div>
+        <h2>Запускаю ClaudeConf.ru</h2>
+        <p>Онлайн-конференция об ИИ для бизнеса. Та же модель, что выросла в wbcom.ru: сильные авторы, бесплатный вход через подписки, записи для тех, кто не успел вживую.</p>
+        <a class="btn" href="https://claudeconf.ru">Перейти на claudeconf.ru</a>
+      </div>
+      <ul>
+        <li>24–26 декабря<span>три дня эфиров онлайн</span></li>
+        <li>ИИ для бизнеса и денег<span>практика авторов, а не обзор технологий</span></li>
+        <li>Открыт набор спикеров и партнёров<span>пишите в Telegram @fest</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Марк Богданов · организатор онлайн-конференций</span><span>Telegram: <a href="https://t.me/fest">@fest</a> · канал <a href="https://t.me/bgdvmrk">@bgdvmrk</a></span></div></footer>
+
+<script>
+{
+const AVA = [["aleksandr-babruev","Александр Бабруев"],["aleksandr-evdokimov","Александр Евдокимов"],["aleksandr-leonov","Александр Леонов"],["aleksandr-pivovarov","Александр Пивоваров"],["aleksandr-rumyancev","Александр Румянцев"],["aleksandr-shorohov","Александр Шорохов"],["aleksandr-treger","Александр Трегер"],["aleksandra-arenbrister","Александра Аренбристер"],["aleksey-afalov","Алексей Афалов"],["aleksey-andriyanenko","Алексей Андрияненко"],["aleksey-belyy","Алексей Белый"],["aleksey-fedorov","Алексей Федоров"],["alena-traschenko","Алена Тращенко"],["ali-ozdiev","Али Оздиев"],["alina-zakirova","Алина Закирова"],["anastasiya-dairova","Анастасия Даирова"],["anastasiya-kushnirenko","Анастасия Кушниренко"],["andrey-yacenko","Андрей Яценко"],["anna-alikberova","Анна Аликберова"],["anna-baranova","Анна Баранова"],["anna-fomicheva","Анна Фомичева"],["anna-mishenkina","Анна Мишенькина"],["anna-scherbinina","Анна Щербинина"],["anton-bogatushin","Антон Богатушин"],["artem-buhonin","Артём Бухонин"],["artem-kozyrev","Артём Козырев"],["artem-maksimenko","Артём Максименко"],["artem-uspenskiy","Артём Успенский"],["artem-yancov","Артём Янцов"],["buy-vet","Буй Вьет"],["daniil-kovalenko","Даниил Коваленко"],["daniil-lebedev","Даниил Лебедев"],["danil-elmeev","Данил Ельмеев"],["danil-ovchinnikov","Данил Овчинников"],["danil-shorobura","Данил Шоробура"],["denis-dobryakov","Денис Добряков"],["diana-palash","Диана Палаш"],["dmitriy-hvan","Дмитрий Хван"],["dmitriy-kovpak","Дмитрий Ковпак"],["dmitriy-stepunkov","Дмитрий Степунков"],["dmitriy-surcukov","Дмитрий Сурцуков"],["dmitriy-tolstokulakov","Дмитрий Толстокулаков"],["egor-verpekin","Егор Верпекин"],["egor-zvezdin","Егор Звездин"],["ekaterina-kirmasova","Екатерина Кирмасова"],["ekaterina-shumskaya","Екатерина Шумская"],["ekaterina-trefilova","Екатерина Трефилова"],["el-nevtaliev","Эл Невталиев"],["elena-menshenina","Елена Меньшенина"],["elmir-izyatullin","Эльмир Изятуллин"],["ermi-stepanyan","Эрми Степанян"],["galina-vorozhbit","Галина Ворожбит"],["gulnara-gumerova","Гульнара Гумерова"],["igor-koshelev","Игорь Кошелев"],["igor-shanchenko","Игорь Шанченко"],["ilya-aliluev","Илья Алилуев"],["ilya-kalinin","Илья Калинин"],["irina-agafonova","Ирина Агафонова"],["irina-didmanidze","Ирина Дидманидзе"],["karina-mihel","Карина Михель"],["katerina-nudga","Катерина Нудьга"],["kirill-minaev","Кирилл Минаев"],["klim-babakov","Клим Бабаков"],["kristina-tarba","Кристина Тарба"],["kseniya-bogdanova","Ксения Богданова"],["lev-slepenkov","Лев Слепенков"],["liliya-zharkova","Лилия Жаркова"],["maksim-dimitrov","Максим Димитров"],["maksim-emelyanov","Максим Емельянов"],["maksim-gralnik","Максим Гральник"],["maksim-hohlov","Максим Хохлов"],["maksim-obushenkov","Максим Обушенков"],["maksim-popov","Максим Попов"],["marina-zaharova","Марина Захарова"],["mariya-kuleshova","Мария Кулешова"],["mariya-sevostyanova","Мария Севостьянова"],["mariya-soloveva","Мария Соловьева"],["mihail-linnik","Михаил Линник"],["mihail-melnikov","Михаил Мельников"],["mihail-shebzuhov","Михаил Шебзухов"],["mihail-snitkov","Михаил Снитков"],["mirat-muhametzyanov","Мират Мухаметзянов"],["nikita-balandin","Никита Баландин"],["nikita-klinov","Никита Клинов"],["oleg-nosov","Олег Носов"],["olesya-rehtina","Олеся Рехтина"],["olga-denisova","Ольга Денисова"],["olga-vorobeva","Ольга Воробьева"],["pavel-mihaylov","Павел Михайлов"],["pavel-novak","Павел Новак"],["polina-gavrichkina","Полина Гавричкина"],["polina-kulagina","Полина Кулагина"],["roman-kim","Роман Ким"],["roman-scherbakov","Роман Щербаков"],["sergey-kolesnik","Сергей Колесник"],["sergey-kostyuhin","Сергей Костюхин"],["sofiya-riyaka","София Рияка"],["sofya-zozulya","Софья Зозуля"],["svetlana-yarmuhametova","Светлана Ярмухаметова"],["tatyana-leonova","Татьяна Леонова"],["tatyana-vronskaya","Татьяна Вронская"],["tigran-santuryan","Тигран Сантурян"],["vadim-podskrebaev","Вадим Подскребаев"],["vadim-vedernikov","Вадим Ведерников"],["valeriy-krivich","Валерий Кривич"],["valeriy-ryazanov","Валерий Рязанов"],["valeriya-myachina","Валерия Мячина"],["vardan-shaginyan","Вардан Шагинян"],["viktoriya-goryunova","Виктория Горюнова"],["viktoriya-sofronova","Виктория Софронова"],["vitaliy-tein","Виталий Теин"],["vladimir-vorobev","Владимир Воробьев"],["vladislav-laskin","Владислав Ласкин"],["vladislav-polagushin","Владислав Полагушин"],["vyacheslav-malyh","Вячеслав Малых"],["yana-korobschikova","Яна Коробщикова"],["yaroslav-tverdov","Ярослав Твердов"],["yuliya-tabachinskaya","Юлия Табачинская"],["yuriy-karpov","Юрий Карпов"],["n-burdinsky",""],["n-elistratkin",""],["n-haletsky",""],["n-kenzhaev",""],["n-latypova",""],["n-malushko",""],["n-novikov",""],["n-pekinsky",""],["n-razakova",""],["n-samitov",""],["n-sedina",""],["n-valeev",""]];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (matchMedia('(pointer: coarse)').matches) document.querySelector('.scrollhint').textContent = 'Проведи пальцем по шару';
+
+/* ---------- шар из частиц (WebGL) ---------- */
+const cv = document.getElementById('orb');
+const hero = cv.parentElement;
+const gl = cv.getContext('webgl', {antialias: false, premultipliedAlpha: false, alpha: true});
+const chips = [...document.querySelectorAll('.chip')];
+const mob = innerWidth < 700, N = mob ? 7000 : 16000, S = mob ? 140 : 320;
+const GA = Math.PI * (3 - Math.sqrt(5));
+let mx = .5, my = .5, sx = .5, sy = .5, mIn = 0, mInS = 0, cxp = -9, cyp = -9, scx = -9, scy = -9;
+hero.addEventListener('pointermove', e => { const b = hero.getBoundingClientRect(); mx = (e.clientX - b.left) / b.width; my = (e.clientY - b.top) / b.height; cxp = mx * 2 - 1; cyp = 1 - my * 2; mIn = 1; });
+hero.addEventListener('pointerleave', () => mIn = 0);
+function placeChips() {
+  const b = hero.getBoundingClientRect();
+  for (const c of chips) { c.style.left = (b.width / 2 + b.width * +c.dataset.x - c.offsetWidth / 2) + 'px'; c.style.top = (b.height * .53 + b.height * +c.dataset.y) + 'px'; }
+}
+new ResizeObserver(placeChips).observe(hero);
+if (gl) {
+  const VS = `
+attribute vec3 p; attribute vec3 a;
+uniform float t, R, asp, k, inS; uniform vec2 rot, m; uniform float dpr;
+varying vec2 uv; varying float dep; varying float star;
+void main(){
+  if (a.z > 1.5) {
+    star = 1.0; dep = a.y;
+    vec2 q = vec2(fract(p.x + t*0.02*a.y + rot.x*0.02*a.y), p.y + rot.y*0.02*a.y);
+    gl_Position = vec4(q.x*2.0-1.0, 1.0-q.y*2.0, 0.0, 1.0);
+    gl_PointSize = (a.y > 0.7 ? 2.0 : 1.2) * dpr;
+    uv = vec2(0.5 + 0.5*sin(t*8.0 + a.x));
+    return;
+  }
+  star = 0.0;
+  vec3 v = p;
+  float n = sin(v.x*2.1 + t*3.0)*cos(v.y*2.3 - t*2.2) + sin(v.z*2.7 + v.y*1.3 + t*2.6)*0.7 + sin((v.x+v.z)*4.0 + t*4.0)*0.18;
+  v *= a.x * (1.0 + n*0.085);
+  float cY = cos(rot.x), sY = sin(rot.x), cP = cos(rot.y), sP = sin(rot.y);
+  vec3 r1 = vec3(v.x*cY - v.z*sY, v.y, v.x*sY + v.z*cY);
+  vec3 r2 = vec3(r1.x, r1.y*cP - r1.z*sP, r1.y*sP + r1.z*cP);
+  float f = 1.9 / (1.9 - r2.z*0.6);
+  vec2 s = vec2(r2.x*f*R/asp, r2.y*f*R - 0.06);
+  vec2 d = s - m; d.x *= asp;
+  float dl = length(d), rad = 0.24;
+  if (dl < rad) { float w = pow(1.0 - dl/rad, 2.0) * 0.09 * inS; s += normalize(d + 1e-5) * w * vec2(1.0/asp, 1.0); }
+  gl_Position = vec4(s, 0.0, 1.0);
+  dep = (r2.z + 1.0) * 0.5;
+  gl_PointSize = (1.3 + dep*1.8) * dpr * k;
+  uv = a.yz;
+}`;
+  const FS = `
+precision mediump float;
+uniform sampler2D tx; uniform float hasTx;
+varying vec2 uv; varying float dep; varying float star;
+void main(){
+  vec2 c = gl_PointCoord - 0.5; float r = length(c);
+  if (r > 0.5) discard;
+  float soft = smoothstep(0.5, 0.15, r);
+  if (star > 0.5) { gl_FragColor = vec4(vec3(0.94,0.43,0.27) * soft * uv.x * dep, 1.0); return; }
+  vec3 col = hasTx > 0.5 ? texture2D(tx, uv).rgb : vec3(0.94,0.41,0.25);
+  col += vec3(0.12,0.1,0.08) * dep;
+  float a = (0.16 + dep*0.84) * (0.35 + dep*0.9);
+  gl_FragColor = vec4(col * a * soft, 1.0);
+}`;
+  const sh = (ty, src) => { const s = gl.createShader(ty); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(s)); return s; };
+  const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr); gl.useProgram(pr);
+  const T = N + S, pos = new Float32Array(T * 3), att = new Float32Array(T * 3);
+  for (let i = 0; i < N; i++) {
+    const y = 1 - (i + .5) / N * 2, r = Math.sqrt(1 - y * y), a = i * GA, x = Math.cos(a) * r, z = Math.sin(a) * r;
+    pos.set([x, y, z], i * 3);
+    att.set([1 + (Math.random() - .5) * .08, (Math.atan2(z, x) / Math.PI + 1) / 2, 1 - (y + 1) / 2], i * 3);
+  }
+  for (let i = N; i < T; i++) { pos.set([Math.random(), Math.random(), 0], i * 3); att.set([Math.random() * 6.28, Math.random() * .6 + .2, 2], i * 3); }
+  const buf = (data, name) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW); const l = gl.getAttribLocation(pr, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 3, gl.FLOAT, false, 0, 0); };
+  buf(pos, 'p'); buf(att, 'a');
+  const U = n => gl.getUniformLocation(pr, n);
+  const uT = U('t'), uR = U('R'), uA = U('asp'), uK = U('k'), uI = U('inS'), uRot = U('rot'), uM = U('m'), uD = U('dpr'), uH = U('hasTx');
+  gl.uniform1f(uH, 0);
+  const pl = new Image();
+  pl.onload = () => { const tx = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tx); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, pl); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); gl.uniform1i(U('tx'), 0); gl.uniform1f(uH, 1); };
+  pl.crossOrigin = 'anonymous'; pl.src = 'https://bgdvmrk.github.io/mark-org/plate.jpg';
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.clearColor(0, 0, 0, 0);
+  let W = 1, H = 1, D = 1;
+  const size = () => { D = Math.min(devicePixelRatio || 1, 2); W = cv.width = Math.round(hero.clientWidth * D); H = cv.height = Math.round(hero.clientHeight * D); gl.viewport(0, 0, W, H); };
+  new ResizeObserver(size).observe(hero); size();
+  let t = 0, vis = true, last = performance.now();
+  new IntersectionObserver(e => vis = e[0].isIntersecting).observe(hero);
+  const frame = now => {
+    requestAnimationFrame(frame);
+    const dt = Math.min(50, now - last); last = now;
+    if (!vis) return;
+    if (!reduce) t += .006 * dt / 16.7;
+    sx += (mx - sx) * .05; sy += (my - sy) * .05; mInS += (mIn - mInS) * .06; scx += (cxp - scx) * .14; scy += (cyp - scy) * .14;
+    const asp = W / H;
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform1f(uT, t); gl.uniform1f(uA, asp); gl.uniform1f(uR, Math.min(W, H) * (mob ? .4 : .36) * 2 / H);
+    gl.uniform1f(uK, mob ? 1 : 1); gl.uniform1f(uI, mInS); gl.uniform1f(uD, D);
+    gl.uniform2f(uRot, t * 1.4 + (sx - .5) * 1.1, (sy - .5) * .7); gl.uniform2f(uM, scx, scy);
+    gl.drawArrays(gl.POINTS, 0, T);
+    for (const c of chips) c.style.transform = `translate(${(sx - .5) * -18}px,${(sy - .5) * -14}px)`;
+  };
+  requestAnimationFrame(frame);
+}
+
+/* ---------- сфера аватарок ---------- */
+const sp = document.getElementById('sphere'), tip = document.getElementById('tip');
+const GA2 = Math.PI * (3 - Math.sqrt(5)), M = AVA.length, els = [], V = [];
+AVA.forEach(([id, name], i) => {
+  const e = document.createElement('div'); e.className = 'av' + (i % 17 === 5 ? ' r' : '');
+  e.style.backgroundImage = `url(https://bgdvmrk.github.io/mark-org/ava/${id}.jpg)`;
+  e.dataset.n = name; sp.appendChild(e); els.push(e);
+  const y = 1 - (i + .5) / M * 2, r = Math.sqrt(1 - y * y), a = i * GA2;
+  V.push([Math.cos(a) * r, y, Math.sin(a) * r]);
+});
+let ay = 0, ax = -.25, vy = reduce ? 0 : .0035, vx = 0, drag = false, lx = 0, ly = 0, hov = null;
+sp.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; sp.setPointerCapture(e.pointerId); });
+sp.addEventListener('pointermove', e => {
+  if (drag) { vy = (e.clientX - lx) * .005; vx = (e.clientY - ly) * .005; ay += vy; ax += vx; lx = e.clientX; ly = e.clientY; }
+});
+const end = () => drag = false;
+sp.addEventListener('pointerup', end); sp.addEventListener('pointercancel', end);
+sp.addEventListener('pointerover', e => { if (e.target.classList.contains('av') && e.target.dataset.n) { hov = e.target; tip.textContent = hov.dataset.n; tip.style.opacity = 1; } });
+sp.addEventListener('pointerout', e => { if (e.target === hov) { hov = null; tip.style.opacity = 0; } });
+let spVis = false;
+new IntersectionObserver(e => spVis = e[0].isIntersecting).observe(sp);
+function spin() {
+  requestAnimationFrame(spin);
+  if (!spVis) return;
+  if (!drag) { vy += ((reduce ? 0 : .0035) - vy) * .02; vx *= .94; ay += vy; ax += vx; }
+  ax = Math.max(-1.2, Math.min(1.2, ax));
+  const Rr = sp.clientWidth * .42, c1 = Math.cos(ay), s1 = Math.sin(ay), c2 = Math.cos(ax), s2 = Math.sin(ax);
+  for (let i = 0; i < M; i++) {
+    const [x, y, z] = V[i];
+    const x1 = x * c1 - z * s1, z1 = x * s1 + z * c1, y2 = y * c2 - z1 * s2, z2 = y * s2 + z1 * c2;
+    const s = .55 + (z2 + 1) * .3, e = els[i];
+    e.style.transform = `translate(${x1 * Rr}px,${y2 * Rr}px) scale(${s})`;
+    e.style.opacity = (.25 + (z2 + 1) * .375).toFixed(2);
+    e.style.zIndex = 100 + Math.round(z2 * 100);
+    e.style.filter = z2 < -.2 ? 'grayscale(.7) brightness(.6)' : '';
+    if (e === hov) { tip.style.left = (sp.clientWidth / 2 + x1 * Rr) + 'px'; tip.style.top = (sp.clientHeight / 2 + y2 * Rr - 20 * s) + 'px'; }
+  }
+}
+spin();
+}
+</script>
