@@ -1,4 +1,4 @@
-<!-- mark v3 -->
+<!-- mark v3.1 -->
 <style>html,body,#allrecords,.t123,#t-footer,#t-footer .t396__artboard,#t-footer .t396__carrier,#t-footer .t396__filter{background-color:#050404!important}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
 <style>
 @font-face{font-family:TildaSans;font-weight:250 1000;font-display:swap;src:url(https://static.tildacdn.com/fonts/tildasans/TildaSans-VF.woff2) format('woff2')}
@@ -86,7 +86,7 @@
 #mb details.names{margin-top:14px}
 #mb summary{display:inline-block;padding:10px 0;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4);list-style:none}
 #mb summary::-webkit-details-marker{display:none}
-#mb details[open] summary{display:none}
+#mb details[open] .o,#mb details:not([open]) .z{display:none}
 /* отзывы */
 #mb .rev{columns:3;column-gap:20px;margin-top:44px}
 #mb .rev figure{break-inside:avoid;margin:0 0 20px;padding:26px 26px 22px;border-radius:18px;background:#121010;border:1px solid rgba(255,255,255,.08)}
@@ -157,7 +157,7 @@
 <p class="lead">Спикеры уходят с&nbsp;подписчиками и&nbsp;заявками, партнёры получают трафик, участники&nbsp;— свежий срез рынка.</p>
 <div class="cta"><a class="btn p" href="#january">Стать партнёром</a><a class="btn g" href="#results">Итоги ClaudeConf.ru</a></div></div>
 </div>
-<div class="w next"><span>Ближайшие</span><a href="#january"><b>ClaudeConf.ru</b> январь 2027</a><a href="#january"><b>wbcom.ru</b> 21–23&nbsp;января 2027</a></div>
+<div class="w next"><span>Скоро в&nbsp;эфире</span><a href="#january"><b>ClaudeConf.ru</b> январь 2027</a><a href="#january"><b>wbcom.ru</b> 21–23&nbsp;января 2027</a></div>
 
 <section id="results"><div class="w">
 <span class="pill">24–26 декабря 2026</span>
@@ -166,7 +166,7 @@
 <div class="nums">
 <div class="hot"><b>2 255</b><span>регистраций</span></div>
 <div><b>592</b><span>человека онлайн на&nbsp;пике</span></div>
-<div><b>9 799</b><span>часов в&nbsp;эфире у&nbsp;всех участников вместе</span></div>
+<div><b>9 799</b><span>часов в&nbsp;эфире у&nbsp;всех участников&nbsp;вместе</span></div>
 <div><b>22</b><span>спикера и&nbsp;22&nbsp;часа выступлений</span></div>
 </div>
 <div class="proof">
@@ -180,10 +180,10 @@
 </div></section>
 
 <section id="speakers"><div class="w duo">
-<div class="sph" id="s1" role="group" tabindex="0" aria-label="Сфера с портретами 22 спикеров ClaudeConf.ru, вращается стрелками влево и вправо"><canvas></canvas><div class="tip" aria-live="polite"></div></div>
+<div class="sph" id="s1" role="group" tabindex="0" aria-label="Сфера с портретами 22 спикеров ClaudeConf.ru, имена листаются стрелками влево и вправо"><canvas></canvas><div class="tip" aria-live="polite"></div></div>
 <div><h2><b>22 спикера</b><br>за три дня</h2>
 <p class="names">Наташа&nbsp;Нагорнова, Илья&nbsp;Филиппов, Владимир&nbsp;Сургай, Даниил&nbsp;Чепенко, Николай&nbsp;Волосянков, Алина&nbsp;Чурилова</p>
-<details class="names"><summary>Все 22 спикера</summary><p>Артём&nbsp;Воронков, Арина&nbsp;Михална, Кирилл&nbsp;Гурбанов, Денис&nbsp;Сметнев, Никита&nbsp;Велс, Денис&nbsp;Ффринг, Эдвард&nbsp;Гришин, Роман&nbsp;Кумар&nbsp;Виас, Николай&nbsp;Шейко, Дмитрий&nbsp;Попов, Кирилл&nbsp;Пшинник, Станислав&nbsp;Шульгин, Александр&nbsp;Садеков, Илья&nbsp;Измайлов, Александр&nbsp;Чибисов, Шукур&nbsp;Набиев</p></details></div>
+<details class="names"><summary><span class="o">Все 22 спикера</span><span class="z">Свернуть список</span></summary><p>Артём&nbsp;Воронков, Арина&nbsp;Михална, Кирилл&nbsp;Гурбанов, Денис&nbsp;Сметнев, Никита&nbsp;Велс, Денис&nbsp;Ффринг, Эдвард&nbsp;Гришин, Роман&nbsp;Кумар&nbsp;Виас, Николай&nbsp;Шейко, Дмитрий&nbsp;Попов, Кирилл&nbsp;Пшинник, Станислав&nbsp;Шульгин, Александр&nbsp;Садеков, Илья&nbsp;Измайлов, Александр&nbsp;Чибисов, Шукур&nbsp;Набиев</p></details></div>
 </div></section>
 
 <section id="reviews"><div class="w">
@@ -193,14 +193,14 @@
 </div></section>
 
 <section id="wbcom"><div class="w duo r">
-<div class="sph" id="s2" role="group" tabindex="0" aria-label="Сфера с портретами 131 спикера wbcom.ru, вращается стрелками влево и вправо"><canvas></canvas><div class="tip" aria-live="polite"></div></div>
+<div class="sph" id="s2" role="group" tabindex="0" aria-label="Сфера с портретами 131 спикера wbcom.ru, имена листаются стрелками влево и вправо"><canvas></canvas><div class="tip" aria-live="polite"></div></div>
 <div><h2><b>wbcom.ru</b><br>с июля 2025</h2>
 <p class="lead">Онлайн-конференции для селлеров и&nbsp;брендов на&nbsp;маркетплейсах.</p>
 <ul class="facts">
 <li><b>13</b><span>конференций, последняя прошла 26–29&nbsp;ноября</span></li>
 <li><b>339</b><span>выступлений</span></li>
 <li><b>1 267</b><span>регистраций на&nbsp;ноябрьскую конференцию</span></li>
-<li><b>15 392</b><span>человека в&nbsp;базе на&nbsp;конец октября</span></li>
+<li><b>15 392</b><span>человека в&nbsp;базе на&nbsp;конец&nbsp;октября</span></li>
 </ul></div>
 </div></section>
 
@@ -220,7 +220,7 @@
 <p class="dt"><b>Январь</b> 2027</p>
 <p class="tx">ИИ для бизнеса: Claude, ChatGPT и&nbsp;агенты. Точную дату объявим в&nbsp;<a href="https://t.me/claudeconf" style="text-decoration:underline;text-underline-offset:3px">Telegram-канале</a>.</p>
 <p class="ps">В декабре: 2&nbsp;255&nbsp;регистраций, 592&nbsp;человека на&nbsp;пике</p>
-<a class="btn" href="https://t.me/Bogdanchek?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%BD%D0%B0%20ClaudeConf.ru%20%D0%B2%20%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D0%B5">Обсудить партнёрство</a><a class="st" href="https://claudeconf.ru">claudeconf.ru</a></article>
+<a class="btn" href="https://t.me/Bogdanchek?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%BD%D0%B0%20ClaudeConf.ru%20%D0%B2%20%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D0%B5">Обсудить партнёрство</a><a class="st" href="https://claudeconf.ru">ClaudeConf.ru</a></article>
 <article class="kc"><div class="nm">wbcom.ru</div>
 <p class="dt"><b>21–23 января</b> 2027</p>
 <p class="tx">Маркетплейсы: продвижение, реклама, логистика и&nbsp;деньги селлера.</p>
@@ -241,8 +241,8 @@ const place=()=>{const w=hero.clientWidth,h=hero.clientHeight;chips.forEach(c=>{
 onSize(hero,place);place();document.fonts&&document.fonts.ready.then(place);
 let stop=()=>{};
 if(gl){
-cv.addEventListener('webglcontextlost',e=>{e.preventDefault();stop()});cv.addEventListener('webglcontextrestored',()=>orb(false));orb(true)}
-function orb(first){
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();if(orb.im)orb.im.onload=null});cv.addEventListener('webglcontextrestored',()=>orb());orb()}
+function orb(){
 const mob=innerWidth<700,N=mob?9000:19000,S=mob?90:220,T=N+S;
 const VS=`attribute vec3 p,a;uniform float t,R,asp,inS,dpr,ex,dim;uniform vec2 rot,m;varying vec2 uv;varying float br,star;
 void main(){
@@ -265,14 +265,14 @@ void main(){float r=length(gl_PointCoord-.5);if(r>.5)discard;float s=1.-smoothst
 if(star>.5){gl_FragColor=vec4(vec3(.94,.43,.27)*s*br,1.);return;}
 vec3 c=hasTx>.5?texture2D(tx,uv).rgb:vec3(.94,.41,.25);c+=vec3(.2,.13,.09)*br;gl_FragColor=vec4(c*br*s,1.);}`;
 const sh=(y,s)=>{const o=gl.createShader(y);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
-const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.style.display='none';return}gl.useProgram(pr);
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.style.display='none';return}const first=!orb.on;orb.on=true;cv.style.display='block';gl.useProgram(pr);
 const pos=new Float32Array(T*3),att=new Float32Array(T*3),rnd=Math.random;
 for(let i=0;i<N;i++){const y=1-(i+.5)/N*2,r=Math.sqrt(1-y*y),a=i*GA,x=Math.cos(a)*r,z=Math.sin(a)*r;pos.set([x,y,z],i*3);att.set([1+(rnd()-.5)*.07,(Math.atan2(z,x)/Math.PI+1)/2,1-(y+1)/2],i*3)}
 for(let i=N;i<T;i++){pos.set([rnd(),rnd(),0],i*3);att.set([rnd()*6.28,rnd()*.6+.2,2],i*3)}
 [[pos,'p'],[att,'a']].forEach(([d,n])=>{gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,n);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,3,gl.FLOAT,false,0,0)});
 const U={};['t','R','asp','inS','rot','m','dpr','ex','dim','hasTx','tx'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
 gl.uniform1f(U.hasTx,0);
-const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(a=>gl.texParameteri(gl.TEXTURE_2D,...a));gl.uniform1i(U.tx,0);gl.uniform1f(U.hasTx,1);once()};im.src=B+'../plate.jpg';
+const im=orb.im=new Image();im.crossOrigin='anonymous';im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(a=>gl.texParameteri(gl.TEXTURE_2D,...a));gl.uniform1i(U.tx,0);gl.uniform1f(U.hasTx,1);once()};im.src=B+'../plate.jpg';
 gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.clearColor(0,0,0,0);
 let W=1,H=1,D=1,cap=2,nf=0,ms=0,t=.6,last=0,mx=.5,my=.5,sx=.5,sy=.5,mi=0,mis=0,cx=-9,cy=-9,qx=-9,qy=-9;
 const size=()=>{D=Math.min(devicePixelRatio||1,cap);W=cv.width=Math.round(hero.clientWidth*D);H=cv.height=Math.round(hero.clientHeight*D);gl.viewport(0,0,W,H);once()};
@@ -282,7 +282,7 @@ gl.uniform1f(U.ex,ex);gl.uniform1f(U.dim,mob?.13:.2);gl.uniform1f(U.inS,mis);gl.
 function once(){if(reduce)draw()}
 if(first)onSize(hero,()=>orb.size());orb.size=size;size();
 if(!reduce){
-if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();mx=(e.clientX-b.left)/b.width;my=(e.clientY-b.top)/b.height;cx=mx*2-1;cy=1-my*2;if(!mi){qx=cx;qy=cy}mi=1});hero.addEventListener('pointerleave',()=>mi=0)}
+orb.mv=e=>{const b=hero.getBoundingClientRect();mx=(e.clientX-b.left)/b.width;my=(e.clientY-b.top)/b.height;cx=mx*2-1;cy=1-my*2;if(!mi){qx=cx;qy=cy}mi=1};orb.out=()=>mi=0;if(first&&matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>orb.mv(e));hero.addEventListener('pointerleave',()=>orb.out())}
 let id=0;const fr=n=>{id=requestAnimationFrame(fr);const dt=Math.min(50,n-last);last=n;if(cap>1&&nf<120&&++nf>20){ms+=dt;if(nf===120&&ms/100>26){cap=1;size()}}/* слабый телефон: вдвое меньше точек экрана */t+=.0052*dt/16.7;sx+=(mx-sx)*.05;sy+=(my-sy)*.05;mis+=(mi-mis)*.06;qx+=(cx-qx)*.14;qy+=(cy-qy)*.14;draw();chips.forEach(c=>c.style.transform=`translate(${(sx-.5)*-18}px,${(sy-.5)*-14}px)`)};
 const go=v=>{cancelAnimationFrame(id);if(v){last=performance.now();id=requestAnimationFrame(fr)}};stop=()=>go(false);orb.go=go;if(first)onSee(hero,v=>{orb.vis=v;orb.go(v&&!gl.isContextLost())});else go(orb.vis)}
 }
@@ -291,7 +291,7 @@ function sphere(id,src,cell,cols,names,k,dots,light){let lg;
 const el=root.querySelector(id),c=el.querySelector('canvas'),g=c.getContext('2d'),tip=el.querySelector('.tip'),n=names.length,V=[],P=[];
 const pt=(i,m)=>{const y=1-(i+.5)/m*2,r=Math.sqrt(1-y*y),a=i*GA;return[Math.cos(a)*r,y,Math.sin(a)*r]};
 for(let i=0;i<n;i++)V.push(pt(i,n));for(let i=0;i<dots;i++)P.push(pt(i,dots));
-const im=new Image();let kb=false,ok=false,ay=.4,ax=-.22,vy=reduce?0:.0032,vx=0,drag=false,lx=0,ly=0,px=-1,py=-1,W=0,D=1,vis=false,raf=0,scr=[],hs=0,hi=-1;
+const im=new Image();let kb=false,ki=-1,ty=0,tx=0,ok=false,ay=.4,ax=-.22,vy=reduce?0:.0032,vx=0,drag=false,lx=0,ly=0,px=-1,py=-1,W=0,D=1,vis=false,raf=0,scr=[],hs=0,hi=-1;
 const size=()=>{D=Math.min(devicePixelRatio||1,2);W=el.clientWidth;c.width=c.height=Math.round(W*D);if(light){lg=g.createLinearGradient(W*.15,W*.1,W*.85,W*.9);lg.addColorStop(0,'rgba(240,110,60,.3)');lg.addColorStop(.5,'rgba(215,6,32,.04)');lg.addColorStop(1,'rgba(5,4,4,.5)')}kick()};
 const rot=(v,a,b,s,d)=>{const x=v[0]*a-v[2]*b,z=v[0]*b+v[2]*a;return[x,v[1]*s-z*d,v[1]*d+z*s]};
 function draw(){
@@ -301,7 +301,7 @@ const gr=g.createRadialGradient(o,o,0,o,o,W*.5);gr.addColorStop(0,'rgba(215,6,32
 const pp=P.map(v=>rot(v,a,b,s,d)),dot=q=>{const f=1.9/(1.9-q[2]*.45);g.globalAlpha=.12+(q[2]+1)*.3;g.fillStyle='#f0693f';g.beginPath();g.arc(o+q[0]*f*R*.98,o+q[1]*f*R*.98,.7+(q[2]+1)*.45,0,7);g.fill()};
 pp.forEach(q=>q[2]<0&&dot(q));
 scr=V.map((v,i)=>{const q=rot(v,a,b,s,d),f=1.9/(1.9-q[2]*.45);return{i,z:q[2],x:o+q[0]*f*R*.9,y:o+q[1]*f*R*.9,r:W*k*f*(.62+(q[2]+1)*.19)}}).sort((m,l)=>m.z-l.z);
-let h=-1;if(!ok);else if(kb)h=scr[n-1].i;else if(px>=0&&!drag)for(let j=scr.length-1;j>=0;j--){const e=scr[j];if(e.z<-.1)break;if((e.x-px)**2+(e.y-py)**2<e.r*e.r){h=e.i;break}}
+let h=-1;if(!ok);else if(kb)h=ki;else if(px>=0&&!drag)for(let j=scr.length-1;j>=0;j--){const e=scr[j];if(e.z<-.1)break;if((e.x-px)**2+(e.y-py)**2<e.r*e.r){h=e.i;break}}
 if(h!==hi){hi=h;hs=0}hs=Math.min(1,hs+.12);
 let top=null;const face=(e,m)=>{g.globalAlpha=Math.min(1,.16+Math.max(0,e.z+.75)*.75);if(ok)g.drawImage(im,e.i%cols*cell,(e.i/cols|0)*cell,cell,cell,e.x-e.r*m,e.y-e.r*m,e.r*2*m,e.r*2*m)};
 let front=false;for(const e of scr){if(!front&&e.z>0){front=true;pp.forEach(q=>q[2]>=0&&dot(q))}if(e.i===hi){top=e;continue}face(e,1)}
@@ -309,14 +309,14 @@ if(light){g.globalAlpha=1;g.globalCompositeOperation='source-atop';g.fillStyle=l
 if(top){top.z=1;face(top,1+.14*hs);g.globalAlpha=1;g.strokeStyle='#f07a45';g.lineWidth=2.5;g.beginPath();g.arc(top.x,top.y,top.r*(1+.14*hs),0,7);g.stroke()}
 g.globalAlpha=1;
 if(top&&names[hi]){if(tip.textContent!==names[hi])tip.textContent=names[hi];const w=tip.offsetWidth;tip.style.transform=`translate(${Math.max(0,Math.min(W-w,top.x-w/2))}px,${top.y-top.r*1.14-40}px)`;tip.style.opacity=1}else tip.style.opacity=0}
-function loop(){raf=0;if(!vis)return;if(!drag){const base=reduce||kb||hi>=0?0:.0032;vy+=(base-vy)*(hi>=0?.12:.03);vx*=.94;ay+=vy;ax+=vx;ax+=(-.22-ax)*.004}ax=Math.max(-1.1,Math.min(1.1,ax));draw();
+function loop(){raf=0;if(!vis)return;if(kb){const q=ty-ay,m=reduce?1:.16;ay+=Math.atan2(Math.sin(q),Math.cos(q))*m;ax+=(tx-ax)*m}else if(!drag){const base=reduce||kb||hi>=0?0:.0032;vy+=(base-vy)*(hi>=0?.12:.03);vx*=.94;ay+=vy;ax+=vx;ax+=(-.22-ax)*.004}ax=Math.max(-1.1,Math.min(1.1,ax));draw();
 if(!reduce||drag||Math.abs(vy)+Math.abs(vx)>1e-4||hs<1)raf=requestAnimationFrame(loop)}
 function kick(){if(vis&&!raf)raf=requestAnimationFrame(loop)}
 const at=e=>{kb=false;const b=el.getBoundingClientRect();px=e.clientX-b.left;py=e.clientY-b.top};
 el.addEventListener('pointerdown',e=>{at(e);drag=true;lx=e.clientX;ly=e.clientY;el.setPointerCapture(e.pointerId);kick()});
 el.addEventListener('pointermove',e=>{at(e);if(drag){vy=(e.clientX-lx)*-.005;vx=e.pointerType==='mouse'?(e.clientY-ly)*-.005:0;ay+=vy;ax+=vx;lx=e.clientX;ly=e.clientY}kick()});
 const up=()=>{drag=false;kick()};el.addEventListener('pointerup',up);el.addEventListener('pointercancel',()=>{px=-1;up()});el.addEventListener('pointerleave',()=>{px=-1;kick()});
-el.addEventListener('keydown',e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(!s)return;e.preventDefault();kb=true;vy=0;ay+=s*.22;kick()});el.addEventListener('blur',()=>{kb=false;kick()});
+el.addEventListener('keydown',e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(!s)return;e.preventDefault();do ki=(ki+(ki<0&&s<0?0:s)+n)%n;while(!names[ki]);const v=V[ki];ty=Math.atan2(v[0],v[2]);tx=Math.atan2(v[1],Math.hypot(v[0],v[2]));kb=true;vy=vx=0;kick()});el.addEventListener('blur',()=>{kb=false;kick()});
 im.onload=()=>{ok=true;kick()};
 onSee(el,v=>{vis=v;if(vis&&!im.src)im.src=B+src;kick()},'200px');
 onSize(el,size);size()}
